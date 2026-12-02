@@ -93,6 +93,9 @@ class Report(FPDF):
         if self.get_y() + needed > self.h - 22:
             self.add_page()
 
+    def _page_bottom(self):
+        return self.h - 22
+
     def h1(self, text):
         self._keep_next(55)
         self.ln(4)
@@ -105,8 +108,8 @@ class Report(FPDF):
         self.line(20, y, 52, y)
         self.ln(6)
 
-    def h2(self, text):
-        self._keep_next(45)
+    def h2(self, text, needed=45):
+        self._keep_next(needed)
         self.ln(3)
         self.set_font("dv", "B", 11.5)
         self.set_text_color(*NAVY)
@@ -124,6 +127,10 @@ class Report(FPDF):
     def para(self, text, size=9.5, color=DARK, style="", lh=5.4):
         self.set_font("dv", style, size)
         self.set_text_color(*color)
+        lines = self.multi_cell(0, lh, text, dry_run=True, output="LINES", align="L")
+        # Evita vedove/orfane: un paragrafo breve passa intero alla pagina successiva.
+        if len(lines) <= 10 and self.get_y() + len(lines) * lh + 2.6 > self._page_bottom():
+            self.add_page()
         self.multi_cell(0, lh, text, align="L")
         self.ln(2.6)
 
@@ -175,18 +182,34 @@ class Report(FPDF):
 
     def table(self, headers, rows, widths, font_size=8.3):
         line_h = 5.0
-        self._table_header(headers, widths, font_size, line_h)
-        self.set_font("dv", "", font_size)
-        self.set_text_color(*DARK)
-        fill = False
+
+        def header_height():
+            heights = []
+            for w, h in zip(widths, headers):
+                self.set_font("dv", "B", font_size)
+                n = self.multi_cell(w, line_h, str(h), dry_run=True, output="LINES", align="L")
+                heights.append(len(n))
+            return max(heights) * line_h + 3
+
+        # Se la tabella contiene una riga lunga, non isolarne due spezzoni su due pagine.
+        row_heights = []
         for row in rows:
             heights = []
             for w, txt in zip(widths, row):
                 self.set_font("dv", "", font_size)
                 n = self.multi_cell(w, line_h, str(txt), dry_run=True, output="LINES", align="L")
                 heights.append(len(n))
-            row_h = max(heights) * line_h + 2.5
-            if self.get_y() + row_h > self.h - 22:
+            row_heights.append(max(heights) * line_h + 2.5)
+        table_height = header_height() + sum(row_heights) + 5
+        if table_height <= 190 and self.get_y() + table_height > self._page_bottom():
+            self.add_page()
+
+        self._table_header(headers, widths, font_size, line_h)
+        self.set_font("dv", "", font_size)
+        self.set_text_color(*DARK)
+        fill = False
+        for row, row_h in zip(rows, row_heights):
+            if self.get_y() + row_h > self._page_bottom():
                 self.add_page()
                 self._table_header(headers, widths, font_size, line_h)
                 self.set_font("dv", "", font_size)
@@ -234,7 +257,7 @@ def parse_md(path):
             i += 1
             continue
         if re.match(r"^\d+\.\s+", line):
-            blocks.append(("num", re.sub(r"^\d+\.\s+", "", line).strip()))
+            blocks.append(("num", line.strip()))
             i += 1
             continue
         if line.startswith("- "):
@@ -277,9 +300,9 @@ def main():
     pdf = Report()
     pdf.alias_nb_pages()
     pdf.set_title(DOC_TITLE)
-    pdf.set_author("Dicembre 2026")
+    pdf.set_author("Assessment AF Energia — Dicembre 2026")
     pdf.set_subject(DOC_TITLE)
-    pdf.set_keywords("AF Energia, Deep CMS, migrazione, attivazione online, piano 90 giorni")
+    pdf.set_keywords(f"AF Energia, {DOC_TITLE}, assessment preliminare, Dicembre 2026")
 
     # Deriva sottotitolo e metadati dalle righe grezze (i metadati sono una riga per campo)
     subtitle = ""
@@ -303,8 +326,9 @@ def main():
 
     # Skip cover headings already used (first h1, h2, h3, hr)
     num_counter = [0]
+    appendix = [False]
     skip = 4
-    for kind, payload in blocks:
+    for bi, (kind, payload) in enumerate(blocks):
         if skip > 0:
             if kind in ("h1", "h2", "h3", "hr"):
                 skip -= 1
@@ -318,22 +342,37 @@ def main():
         if kind == "h1":
             pdf.h1(strip_md(payload))
         elif kind == "h2":
-            pdf.h2(strip_md(payload))
+            if strip_md(payload).startswith("Appendice"):
+                pdf.add_page()
+                appendix[0] = True
+            next_is_table = bi + 1 < len(blocks) and blocks[bi + 1][0] == "table"
+            pdf.h2(strip_md(payload), needed=230 if next_is_table else 45)
         elif kind == "h3":
             pdf.h3(strip_md(payload))
         elif kind == "p":
             txt = strip_md(payload)
-            if txt.startswith("Nota metodologica:"):
+            if appendix[0]:
+                pdf.para(txt, size=8.3, color=GRAY, lh=4.8)
+            elif txt.startswith("Nota metodologica:"):
                 pdf.para(txt, size=8.3, color=GRAY, lh=4.8)
             else:
                 pdf.para(txt)
         elif kind == "quote":
             pdf.quote_box(strip_md(payload))
         elif kind == "bullet":
-            pdf.bullet(strip_md(payload))
+            if appendix[0]:
+                pdf.bullet(strip_md(payload), size=8.3)
+            else:
+                pdf.bullet(strip_md(payload))
         elif kind == "num":
-            num_counter[0] += 1
-            pdf.bullet(strip_md(payload), marker=f"{num_counter[0]}.")
+            mnum = re.match(r"^(\d+)\.\s*(.*)$", payload, re.S)
+            if mnum:
+                num_counter[0] = int(mnum.group(1))
+                num_text = mnum.group(2)
+            else:
+                num_counter[0] += 1
+                num_text = payload
+            pdf.bullet(strip_md(num_text), marker=f"{num_counter[0]}.")
         elif kind == "table":
             rows = payload
             headers = rows[0]
