@@ -1,0 +1,1202 @@
+{
+  "skills": {
+    "bing-ai-analytics": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "eb16f528309092160108a8f7cb36386ee56b6a9ab33b2bd7908d2a4cd20ecf2a",
+      "skillPath": "skills/bing-ai-analytics/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "cmo-ab-testing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c02bb933387b3520402c02ca21a2247a1cf8fde3652cef499523f8d22daa16d0",
+      "skillPath": ".agents/skills/cmo-ab-testing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ad-creative": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5375b87bd1a87732bddee943378a332da1bc433304d0d32e27b7278768ec105b",
+      "skillPath": ".agents/skills/cmo-ad-creative/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ad-video": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c1bf3508c24a48605fac6afc85b82573cca53c828918da020ddaab6aef3823f4",
+      "skillPath": ".agents/skills/cmo-ad-video/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ads-audit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5ab4b44f26d258709d99bcb7dbd0d5eafee917ac1f32aee936b769902eaad372",
+      "skillPath": ".agents/skills/cmo-ads-audit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ads-budget": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "116af8d8cf546ff528db833fbd24f3d0b0617e07e5cd5ee6814627c90a92bb08",
+      "skillPath": ".agents/skills/cmo-ads-budget/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ads-competitor-research": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "4941545190df4f8bc79047bb0cadad5eadc84432dd38caf39a7adb95613bd737",
+      "skillPath": ".agents/skills/cmo-ads-competitor-research/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ads-launch": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "17c1e11bf4d88d52d021a0bb3d564159d13f784fa323e6d002be8883b46352e3",
+      "skillPath": ".agents/skills/cmo-ads-launch/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ads-monitoring": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "acbde45effd90d630a830253f66749add3b4fd48cf15c157ea07381fb68c7e1e",
+      "skillPath": ".agents/skills/cmo-ads-monitoring/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ads-strategy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d51d17758375f5387aeb54c927c8f5864fa94ce5256a9ed969732d0566ae5aab",
+      "skillPath": ".agents/skills/cmo-ads-strategy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-aeo-content": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "052ce612bbbfe5c38ea881500ce63f29d48974b16ba08eddd38eaa4a49865ab9",
+      "skillPath": ".agents/skills/cmo-aeo-content/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-agent-readiness": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a2ee7e9e61a8ef29c15a2f6ebb421c184324df754ea7cc7f053a5bfde75fb3e5",
+      "skillPath": ".agents/skills/cmo-agent-readiness/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ai-brand-monitoring": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ef97361bb9b80432fce95c440d460c8277ff2530f723baa1ae6338b91cf27825",
+      "skillPath": ".agents/skills/cmo-ai-brand-monitoring/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ai-citation-gaps": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "4ca3dcefe3732afca3862db6aa3b98152f1d17ba7c52166e5d927a624c1e9f69",
+      "skillPath": ".agents/skills/cmo-ai-citation-gaps/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ai-prompt-research": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ffea53809524d50371849fea583fc8060747d30bfb2159597ab447759e508ed2",
+      "skillPath": ".agents/skills/cmo-ai-prompt-research/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ai-visibility": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "6954c117086dea5dc142131718eb5873fdf3fac4860ebe7f04e87b1bbfca2724",
+      "skillPath": ".agents/skills/cmo-ai-visibility/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ai-visibility-audit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f24392aaeed4fffd665331eabed4ef2f9249777b16f0609383c5e7205da34314",
+      "skillPath": ".agents/skills/cmo-ai-visibility-audit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-app-store-optimization": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "0d9d0619493f1748f2743c078e811b217083ed54356efa20f83703e30ed004ae",
+      "skillPath": ".agents/skills/cmo-app-store-optimization/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-attribution": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "05bc8d8e5a972fb357a5c621be2bc87fd86a3f838f8f6d14e334f25e67999c32",
+      "skillPath": ".agents/skills/cmo-attribution/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-autopilot": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "93d28751597133d6ac3f678c01da8685f35db686b3e83358bab47ae7923dc841",
+      "skillPath": ".agents/skills/cmo-autopilot/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-blog-planner": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ad9d9f0368a9a4b5e5beb65068c41729dc1052e51cc73902afcb63025dfd8eec",
+      "skillPath": ".agents/skills/cmo-blog-planner/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-blog-writing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e6ea2d179319ea943b950f1ea6af6293b08baa329029b4a167cce4a352fc387c",
+      "skillPath": ".agents/skills/cmo-blog-writing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-brand-naming": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "aab9b48746528230bb184c0a897fd8606d3da4bba9154b24e6fb9d909cc39d69",
+      "skillPath": ".agents/skills/cmo-brand-naming/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-brand-profile": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5528329f0ad3ae1d27ba12747f7473ab9fea8287e00420ffcc13de9bbc51ac3a",
+      "skillPath": ".agents/skills/cmo-brand-profile/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-brand-protection": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "74af1b3e4a45dbc22a05e1beb52dcab83f0acf6e207b3313b1236791b4823877",
+      "skillPath": ".agents/skills/cmo-brand-protection/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-campaign-analytics": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "eb47ec709249d91ab7f7bdd122d1911eb232930a9d29a202233eb8a54ecd5929",
+      "skillPath": ".agents/skills/cmo-campaign-analytics/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-checkout-cro": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "acbbd244e23f727189c1598d8f2bddc555f08f347e41d6ee614343b596cbfd12",
+      "skillPath": ".agents/skills/cmo-checkout-cro/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-china-social": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "06ae73a35a3bd020032ad9fbf182e5885eb81528dad61c68f3236311230cc459",
+      "skillPath": ".agents/skills/cmo-china-social/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-churn-prevention": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c4c1c7f8c4d1a49de030e1b2d1a4b7c1c950eda588f0e0a471a876dac36a7bcd",
+      "skillPath": ".agents/skills/cmo-churn-prevention/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-client-report": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e38948c57a8e6cb34e8472ecfbbd6f198ca8207874455a32c66b1ebcc5302b8b",
+      "skillPath": ".agents/skills/cmo-client-report/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-closed-loop-measurement": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "715d7e64b19e35c05a609d373f9b59fd1c630a7c2d646cc6ad2abcf61f74591c",
+      "skillPath": ".agents/skills/cmo-closed-loop-measurement/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-co-marketing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5c3765f28e323a263f2152299870792046993086b6e554f36e2212f158658612",
+      "skillPath": ".agents/skills/cmo-co-marketing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-cold-email": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "99a7089a906ba8d00c8f47c032b7a2527a848f120e115ddc1e20209493cc683b",
+      "skillPath": ".agents/skills/cmo-cold-email/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-community": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ccc3da0591a0d1490d8cae2a333227e42c2442fad274705738955a8b3ffc08e5",
+      "skillPath": ".agents/skills/cmo-community/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-competitor-pages": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c21be5cef10e0da3e4fab9486fe2458ecd4b1016aabc83b7b49547000a6bbc92",
+      "skillPath": ".agents/skills/cmo-competitor-pages/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-competitor-research": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d08c0e3f3eac6a1d2bd759fdf44199c3e7bf203ac4d8a837410913ded5ee4a10",
+      "skillPath": ".agents/skills/cmo-competitor-research/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-connect": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f28605f2d7a0919e886c0786ee91703c3a237cd4f169d1ffe3d4a1c899661dd9",
+      "skillPath": ".agents/skills/cmo-connect/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-content-brief": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "dd7c828e2ca940bd65c2a821b86da3ad78ce76997642d66bb77e0f70e39cb2ca",
+      "skillPath": ".agents/skills/cmo-content-brief/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-content-refresh": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d642235142c88e787ac576730eafcaaf01c5363b703937198eed01072909d310",
+      "skillPath": ".agents/skills/cmo-content-refresh/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-content-repurposing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "0a436263d082491de4273e6c4b1d77e696bf19cb3ecda3f733cbc745f8b13f34",
+      "skillPath": ".agents/skills/cmo-content-repurposing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-content-strategy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "99941b25fe11a88abb5a878573fda9a1ab33d74664d4fc188da68fa4dc2c1bcc",
+      "skillPath": ".agents/skills/cmo-content-strategy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-copy-editing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "b9e0856b48f1d59da3e8aebf42dc69eab78fa0bc0b4c3b8433dfdda82736c2b2",
+      "skillPath": ".agents/skills/cmo-copy-editing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-copywriting": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e4e49b4ffe043c92f1a21dd71d56e0364c516269893c740768a66fabf27ab6a5",
+      "skillPath": ".agents/skills/cmo-copywriting/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-customer-research": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "27c094041fb1a4127fc0f364fcb0ffacb031b38f9d89b6e698f30519d2578f69",
+      "skillPath": ".agents/skills/cmo-customer-research/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-daily": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "097a7f17cc2f6cc45f66b9bb2073194dbaeab3a77b907a3e46016486404ca3fc",
+      "skillPath": ".agents/skills/cmo-daily/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-directory-submissions": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "b46fe8b4ce22e4c91d49d9f00efc37049c54524c7a6d4c961a408f03a75a4473",
+      "skillPath": ".agents/skills/cmo-directory-submissions/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-draft-review": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d919e8cea19b7ad53ccb817f93c8a4140373f539af949d50f57ba36944c31e6f",
+      "skillPath": ".agents/skills/cmo-draft-review/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ecommerce-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d9c6a821c1c33e26b543eb49649ef3a9bc66791d84c8fa5d4d61d36eda5626d5",
+      "skillPath": ".agents/skills/cmo-ecommerce-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-email-deliverability": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "0f8ba66f534299559483efb2a81f9931dab86700806f6cc956bd9636e6042c52",
+      "skillPath": ".agents/skills/cmo-email-deliverability/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-email-sequences": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5d088403e10d93ce70171993c90f8c4b961457658419601832f17238680cadfd",
+      "skillPath": ".agents/skills/cmo-email-sequences/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-employee-advocacy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "781300c5d52bfebb3d71458396d8125674c30d098c9d57139e8af2e034652027",
+      "skillPath": ".agents/skills/cmo-employee-advocacy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-entity-audit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "dd05f9295c11203a08d6935a0c61529181205fffa3fb9a63aef85244933c72fb",
+      "skillPath": ".agents/skills/cmo-entity-audit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-events-webinars": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ed79442a719b7c1af6744f39f95af11834d6d81a0dba8e7499dec8d63322c290",
+      "skillPath": ".agents/skills/cmo-events-webinars/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-expert-panel": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "11deebed6f582a2ae7025e4a302ca495832bbc89c22de2f9be8cb4e42d0f4085",
+      "skillPath": ".agents/skills/cmo-expert-panel/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-facebook": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c0f9526e9d4ca1d26f4ce76cf5c33cc4a7ce25f01046548ee96c7371b5e478b8",
+      "skillPath": ".agents/skills/cmo-facebook/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-facebook-posts": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "b55edb4474d0a461f2b72978118c117d3f0d762c7f71e95ad72fb73000c226b1",
+      "skillPath": ".agents/skills/cmo-facebook-posts/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-form-cro": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f31376a844dceff49d85ce718735b9f133e950d5b7941a8741287c27a553e56e",
+      "skillPath": ".agents/skills/cmo-form-cro/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-free-tools": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "376a5c98921e906cda8f69a44250058150a8edf61dc5d655bacc4a88ddc5e56a",
+      "skillPath": ".agents/skills/cmo-free-tools/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-google-ads": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "65dfdb27d0eb4738cbcda48e6bbf9e8ba1153db0421cfb372ceef5eb5522e59b",
+      "skillPath": ".agents/skills/cmo-google-ads/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-google-business": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "52a7d69fa228f137bd0c695080e304d98f7485a300def7bd6faae460a92cb200",
+      "skillPath": ".agents/skills/cmo-google-business/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-google-business-posts": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "364590a169773af80db02a84b4d587822fccb976e81bf0251221923eaac4e76f",
+      "skillPath": ".agents/skills/cmo-google-business-posts/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-humanize": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a30dd969cf3da2aa883f16b976ba7380941e65a54566bb440e1bce8c8cfc4b7e",
+      "skillPath": ".agents/skills/cmo-humanize/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-image-generation": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "1df01e0a954f3bbd0092562e5b37ff16d5daf2f49d120007a95daeb9b4522768",
+      "skillPath": ".agents/skills/cmo-image-generation/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-influencer": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "6ae1c31ee7dcc3bfd0f92c04444fdd1f211d3249c46c2277f5aba7b6527ef7de",
+      "skillPath": ".agents/skills/cmo-influencer/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-instagram": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "687b63aed9855e58aef1a4ce41b2fe532987ccd8ce63d3d90c468adf362bb27f",
+      "skillPath": ".agents/skills/cmo-instagram/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-instagram-posts": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "bb2265d07c435c44df25845f5eda4e9faca73835a4f1c96c50aaefb7877c8af9",
+      "skillPath": ".agents/skills/cmo-instagram-posts/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-international-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f3f57166b35023f085224dd33c2434a74512080cee01ae25eb2edf4a697f67d1",
+      "skillPath": ".agents/skills/cmo-international-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-keyword-clustering": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "3faacd8a53620d85c12186770c2868c1f6167ce240ae28c239c280c0e007aac1",
+      "skillPath": ".agents/skills/cmo-keyword-clustering/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-keyword-research": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f0c35079608903a0a802dff58c10475193e39bcedf4020bd5ee6548d25591d95",
+      "skillPath": ".agents/skills/cmo-keyword-research/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-landing-page-audit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "2144fc147ebbb275fa51c6e913b78963de1d8c0c16bbc9fa27e80eb0a0988391",
+      "skillPath": ".agents/skills/cmo-landing-page-audit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-landing-page-builder": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "0e28214a6e4c820d5fa963c44af38e948fac131139effd847cf60a80537bbedd",
+      "skillPath": ".agents/skills/cmo-landing-page-builder/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-lead-magnets": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ba8cfda6bb8108ad64e4718428959c1ffb816f3403cb66551c15ca0e07d6fe2e",
+      "skillPath": ".agents/skills/cmo-lead-magnets/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-link-building": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "44df9fb13bd19d61791eb0c28fab8f4ac1538b1d0c521dce340900ec47233d98",
+      "skillPath": ".agents/skills/cmo-link-building/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-linkedin": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "b00c6c52d7b792b35cc7d0a35ae2d414de6de788918bc7633a170dd0f883e5a5",
+      "skillPath": ".agents/skills/cmo-linkedin/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-linkedin-ads": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d8cb21716d113bddf0b9daf2cd372d76b28cfd4456eb9a56584e91c56eca531e",
+      "skillPath": ".agents/skills/cmo-linkedin-ads/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-linkedin-engagement": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e16de2d61ed8c1b8bbfb30443e253315216f66e2d477e245ff3019ec83c7d476",
+      "skillPath": ".agents/skills/cmo-linkedin-engagement/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-linkedin-posts": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "3e6c7d104936871b271dabd4b4f5a34e8391296e219b1fb04af8bd6cfab4d18e",
+      "skillPath": ".agents/skills/cmo-linkedin-posts/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-linkedin-profile": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "de0412f94002f060e19f2a8147610d038b987a1419a9023bcd20dbb640e1cf0f",
+      "skillPath": ".agents/skills/cmo-linkedin-profile/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-linkedin-strategy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "7b631b12136f976dd4a08e91105eda264a75e84673d145626bf5bc39ee2b48fd",
+      "skillPath": ".agents/skills/cmo-linkedin-strategy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-local-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "82a30a2d78931e1ad6dbbd8fac09d99075fcaf1906432e719badc36f125b5891",
+      "skillPath": ".agents/skills/cmo-local-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-market-sizing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e91d33b702593db65bfc37c3c746983f0b3935ab6d00f6cfff96896dd8e4f7e2",
+      "skillPath": ".agents/skills/cmo-market-sizing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-marketing-audit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e96ef7c7778598a102ad9ded00e156996e053b12411a86c52969f0c263c25d87",
+      "skillPath": ".agents/skills/cmo-marketing-audit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-marketing-automation": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ca9d63dfdaa9b14d89932159b90ea8d58c1437c8e44f5f92e3965ccc311aa576",
+      "skillPath": ".agents/skills/cmo-marketing-automation/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-marketing-ideas": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "4faeb4b332515d167eae8c5a32d01fadd438d84d9828314323543648bd693fdd",
+      "skillPath": ".agents/skills/cmo-marketing-ideas/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-marketing-plan": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5ace6d2595ce2a5921a5bf710d3449a9cc5b6311087a1c5337c24670ce5dc275",
+      "skillPath": ".agents/skills/cmo-marketing-plan/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-marketing-psychology": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a1363e4fa9954b0f1b3455118bb765a8990abbcb0aaa11b51e27492323c307ec",
+      "skillPath": ".agents/skills/cmo-marketing-psychology/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-memory": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "261bc5da7833234156383d2af4047a2037d49aeeed477fc65ab5f03ba47d5efa",
+      "skillPath": ".agents/skills/cmo-memory/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-meta-ads": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "1558d7948258117291c5597f2a8f33bba61be63f8e9576cd613e323136020171",
+      "skillPath": ".agents/skills/cmo-meta-ads/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-newsletter": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "02439cff512ff5ee04202393508730cc266caaafba45aa92b336af207861f5e5",
+      "skillPath": ".agents/skills/cmo-newsletter/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-offer-design": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f0101ed7f8008581492dfb758b79d04f0532ffa40d116371e2b48544743c01e5",
+      "skillPath": ".agents/skills/cmo-offer-design/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-onboarding-activation": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "68ad72b63fc5bb158308aee14f103b3671c27f3c2a21fc6b0fc682875348b95c",
+      "skillPath": ".agents/skills/cmo-onboarding-activation/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-open-social": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "05f2f46bbf925fcaf7ae89d5d0076b560461d46e7dbea060716b6c043c8de7da",
+      "skillPath": ".agents/skills/cmo-open-social/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-ops-autopilot": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "0d1796b777c8a6906eb08a0d41d8acfa2a8c8ed54ff2ccce6e7dee88aa65b84f",
+      "skillPath": ".agents/skills/cmo-ops-autopilot/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-organic-social": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "334a8a6a6f0bec852f128768d8b339d93becf8fbf34e613d4ec6890465111be5",
+      "skillPath": ".agents/skills/cmo-organic-social/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-page-cro": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "9ca7cced17313b06f4978de29515e81090e2c626a5f11f41d221ba9fdc56f51a",
+      "skillPath": ".agents/skills/cmo-page-cro/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-page-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "379b2fb4bdaac5cfbfa718490539bcee45474e64625e778c119dbf32bca47f40",
+      "skillPath": ".agents/skills/cmo-page-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-paywalls": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "cf152e916a39309516ff4e9cb80aefbde75af9a39726868e29f57ceebf2e9a43",
+      "skillPath": ".agents/skills/cmo-paywalls/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-pinterest": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "92f5050449ce99b93e2616a204479ed829d9d397a125ba4a45b17710200ee3f3",
+      "skillPath": ".agents/skills/cmo-pinterest/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-popups": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "64ae4d340c7b0b0162067230fba6c3aebdc9cbb4b503080a0e740dc32de348d3",
+      "skillPath": ".agents/skills/cmo-popups/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-positioning": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "7d14116fcb68b3dc698ff8dd47466aaf4f3dca8a164e0ff8bfe728252d7d470a",
+      "skillPath": ".agents/skills/cmo-positioning/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-pricing-strategy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "4cd6a9852ade5f5810224d55057e54fadcd13e2beb243c1fe8a2f3ecb32f2060",
+      "skillPath": ".agents/skills/cmo-pricing-strategy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-product-launch": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "8eb0ce6094e435edeaa0091255158aee6a707eb5e15cd34db8fb0838f3f3cb14",
+      "skillPath": ".agents/skills/cmo-product-launch/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-programmatic-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "2566254def374e2eb9147bdaa5120ed08ae28b6ccc2bd16559a5dda20f81e27e",
+      "skillPath": ".agents/skills/cmo-programmatic-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-proposals": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "2c6fd1faa55c05453f786996bf45173ddae9e6f756e6f236125f6e92e6398e4e",
+      "skillPath": ".agents/skills/cmo-proposals/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-prospecting": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d65747ffee1b219a7680bbb565db5ee97ce0f3081770faba7fdefd5011cfb0eb",
+      "skillPath": ".agents/skills/cmo-prospecting/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-public-relations": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d45c0ac4f19fbfe8ffe37bc8a040e297f4a1223ef0c5efb2db94a5dcdc7ed30c",
+      "skillPath": ".agents/skills/cmo-public-relations/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-reddit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e5a17899568a1e015308a686c0fcd66ed762d16ccd68120aba5c13f5ef082763",
+      "skillPath": ".agents/skills/cmo-reddit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-referral-program": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e3a43be8439eda2fcd6b3821de8cb0521696b8202fffe7d29934bbfcbd9789a7",
+      "skillPath": ".agents/skills/cmo-referral-program/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-revops": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d8ced610fe92a7c4f7f4247bb33d94ccf9a5fd8a573553e875ed20f952c223d3",
+      "skillPath": ".agents/skills/cmo-revops/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-routines": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "9779934fcc43016fa52fdd456057e44b7b03f10ad834f075179d5359deff8ae1",
+      "skillPath": ".agents/skills/cmo-routines/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-sales-enablement": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5aef90f500ca048bc74ef0450e66a01c6ed297a9c36d547c41c6486451a57d32",
+      "skillPath": ".agents/skills/cmo-sales-enablement/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-sales-signals": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d90a9b6048f1b5167b0d346717aaa7585db1c156b3e97654f7046a03fbab74ed",
+      "skillPath": ".agents/skills/cmo-sales-signals/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-schema-markup": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "b6e440d8ed49330b63587184eb6556ebb2faaef550dbc80428af767f679cdf1f",
+      "skillPath": ".agents/skills/cmo-schema-markup/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-search-intent": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "057e869484b6894a338d275e90066589c5aae99dd2e66044ef3a0830cb9479b4",
+      "skillPath": ".agents/skills/cmo-search-intent/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-seo-audit": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "4e0aab7a680381b9dfb6d2207a9876c88c4d285cd178f94bcd251a3a40d37b30",
+      "skillPath": ".agents/skills/cmo-seo-audit/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-seo-monitoring": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "da426d7f48af9d19ea9dc3138d59d6eee8ca2d5260d3af434e39ef94bee0b65f",
+      "skillPath": ".agents/skills/cmo-seo-monitoring/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-seo-opportunities": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "031a54978b528772fc07e3a155c5e8427869ed45a268228a387694b14d9b0516",
+      "skillPath": ".agents/skills/cmo-seo-opportunities/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-seo-plan": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "edd6f8a656bc6badfef8f31e40996fd8391fe4b2477b594433470c271ee0cbd1",
+      "skillPath": ".agents/skills/cmo-seo-plan/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-short-form-video": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "49d29e7f60bba26f81040ec62e279e995955d39d7f4d553a5d18e672b7755445",
+      "skillPath": ".agents/skills/cmo-short-form-video/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-signup-flow": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "b8447a4ca0a5a70d696de6b10d46cf1b9b2ca3c966c718fdd6115ecea5aab1b4",
+      "skillPath": ".agents/skills/cmo-signup-flow/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-site-architecture": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "d02f5b04f57bca7ada8f7d656f24be23c2c9f2dac19d8f7fa66532644b4e37f9",
+      "skillPath": ".agents/skills/cmo-site-architecture/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-sms-whatsapp": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "050a99d82926385c7c519bca8d6982750a7b289b7a41ea21b9e09cda7f66a9d7",
+      "skillPath": ".agents/skills/cmo-sms-whatsapp/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-social-analytics": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f3a175a4e0054ab4a1d8e6556b93cc4576927aab329f7260da3ec068e45e6005",
+      "skillPath": ".agents/skills/cmo-social-analytics/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-social-crisis": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ebadd1a89d08898dac078072547ffeee6f997e6c7bb8cee9f75a4ebee7dd1c53",
+      "skillPath": ".agents/skills/cmo-social-crisis/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-social-distribution": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "08bc7e435f59ece79fe0eed0e38ea4b52d908a4af7b1c84523f11e79c8f064c9",
+      "skillPath": ".agents/skills/cmo-social-distribution/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-social-listening": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "287348aa855250c751b54b83e4796700991f6658c352b8187ddc1761532641b7",
+      "skillPath": ".agents/skills/cmo-social-listening/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-social-strategy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "2dce81416efdbd631c0697d1ef443d197310253a20aad32c1e385fec9d501941",
+      "skillPath": ".agents/skills/cmo-social-strategy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-team-access": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "0c77720f237f046faf00e0477abdcf2b1e0c4390200e77d4990080e0c258eb8d",
+      "skillPath": ".agents/skills/cmo-team-access/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-technical-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c42beffe4a58d8130a2f2633936ef92b1fb5c8526edfe23d3f62ba23a6ba8f7b",
+      "skillPath": ".agents/skills/cmo-technical-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-thought-leadership": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "824748102ca81f0c21b4344b6c14c0d471c9f66e0e9d4914bd30bf1adc4fca9b",
+      "skillPath": ".agents/skills/cmo-thought-leadership/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-tiktok": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "92c095c69a6542f70235870d50a41b2297ebcb6504c450dfac7412d613f45f79",
+      "skillPath": ".agents/skills/cmo-tiktok/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-tiktok-posts": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "ee2e8234d585cb249bbca72202be06b30b26201bc45e4b2d4c417de51ddd894d",
+      "skillPath": ".agents/skills/cmo-tiktok-posts/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-tracking-setup": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "340d4c652785b2949ae626c08538f2736bb3abfcdfb1917e961959d6ce39f7d9",
+      "skillPath": ".agents/skills/cmo-tracking-setup/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-video-production": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c4da1c2cec4903ae786837aef02f7a2e81d32d134e0b3176081f29fd2686713a",
+      "skillPath": ".agents/skills/cmo-video-production/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-video-repurposing": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "13ae541f4597bc41027454e0d9fb786439159390c4ed119c1f6fc6d3c9d4e9c4",
+      "skillPath": ".agents/skills/cmo-video-repurposing/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wasted-spend": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "7aa2c723be8f0ee28891660d98e99f4fa83c8e37be95a1dafeac7f61bd054472",
+      "skillPath": ".agents/skills/cmo-wasted-spend/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-website-setup": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a53f90d4ed17511b9337e35c52e91d9f5ad0e2956a2c301fe5df75f15e623189",
+      "skillPath": ".agents/skills/cmo-website-setup/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-weekly-report": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e9542f3160df4ab7482ec5506f72f3bcba58f8ee67ca70af0c9b3f7cea192e7f",
+      "skillPath": ".agents/skills/cmo-weekly-report/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-booking": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "5c4e6b662bb22493658aa50f8c01bab56cf4163f74e25d1d205fe428cba0099c",
+      "skillPath": ".agents/skills/cmo-wp-booking/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-builder": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e91006ccb4f256f76ab671787991cefcee9e01dd61ca38f3978929fb08ab755c",
+      "skillPath": ".agents/skills/cmo-wp-builder/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-child-theme": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "77b57fc1b99fabd46af24d02554e3ed240ae5e3b8688c0ba53a1135214479fc5",
+      "skillPath": ".agents/skills/cmo-wp-child-theme/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-clone": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "620f46365a5b6d74b2f0f9205b90b1a76a00b81ca35ea3c772225e9ebb9203d8",
+      "skillPath": ".agents/skills/cmo-wp-clone/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-faq": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "f5adc2281dd5ee50a0e09ccbed51459386673337f2018d66ade6f08bc1ba77d5",
+      "skillPath": ".agents/skills/cmo-wp-faq/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-images": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "30a2c82c8d300c6bd1c753229c3b78ede2ec876ded5e2b6789ec0090b9eef3d8",
+      "skillPath": ".agents/skills/cmo-wp-images/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-languages": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a8b9f61b0eef85bea579e5e59c08aef5ec5efe1a107a10792db5ca9a3befc093",
+      "skillPath": ".agents/skills/cmo-wp-languages/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-migrate": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "fbce5c6578d23068db1b3310ccdbf1b8d25158cd4a17be328681381801b40676",
+      "skillPath": ".agents/skills/cmo-wp-migrate/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-motion": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e107045726b80c872c4e7a0c5030a41b8375e6ac63febf5142fdb324e40ce8b8",
+      "skillPath": ".agents/skills/cmo-wp-motion/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-move": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "11b7498a5547a04a9f0cf2432a0e66f3e426edd76685f599051387a7a764d72f",
+      "skillPath": ".agents/skills/cmo-wp-move/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-operation": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c8ba949de4a274bc325b7da40b06550eeccc00b807ece320b892630b7705cb6c",
+      "skillPath": ".agents/skills/cmo-wp-operation/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-page-design": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a89de29909407ade898be8b43567e744600ad573315e8d06587def2cdc3c70f1",
+      "skillPath": ".agents/skills/cmo-wp-page-design/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-qa": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "c814fe50108820a17c3ba8f84b5f0a64a10f2e266357df83488e7fc3bb7922e3",
+      "skillPath": ".agents/skills/cmo-wp-qa/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-sections": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "54249eae41d62e72efe323bb2d36833ec7340e16cb8478c280c2d4600d32557f",
+      "skillPath": ".agents/skills/cmo-wp-sections/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-security": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "21d7ab7e6e8726a122657968acba0b4be3c7accd7c48678ea96a9727a5e8c1d5",
+      "skillPath": ".agents/skills/cmo-wp-security/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-seo": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "614293b5afde5e2b8ee87927776dfde670df87b0ffefdb6915e57e34b785d3a7",
+      "skillPath": ".agents/skills/cmo-wp-seo/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-seo-technical": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "11fd636b913906cdf9263fadb4392ecefd098be5b5c0031550eac74c6b581795",
+      "skillPath": ".agents/skills/cmo-wp-seo-technical/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-shop": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "49297152bfaa2ba5ceb441f2e6c02fbc92fc2b1eb182b4d43d2f48a25cb54134",
+      "skillPath": ".agents/skills/cmo-wp-shop/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-wp-vibe-coding": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "3232ded1eb7749a4ee7e12754cf20d72c70f5df25460819a382775afb51e6e32",
+      "skillPath": ".agents/skills/cmo-wp-vibe-coding/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-x-growth": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "e550e947df69a68c42ddf751a2b479b0bf7b79f20c90b56a3f3df7280d978172",
+      "skillPath": ".agents/skills/cmo-x-growth/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-youtube": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "a846291939c7f4c35db72c0110627ab8c51054c00537e3fd2595623e465fe90d",
+      "skillPath": ".agents/skills/cmo-youtube/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-youtube-posts": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "93360cd0a233f8c6c0e8d87cff38fc6bfc549fc8ea0c2a012c24eb610437d083",
+      "skillPath": ".agents/skills/cmo-youtube-posts/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "cmo-youtube-strategy": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "cad8e3f6c87ced5f68b9b29b383809741265812ae373abc50d5e29e74848bfb7",
+      "skillPath": ".agents/skills/cmo-youtube-strategy/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
+      "computedHash": "6b86be15d7e8397c27d339fbcbf72718854f96f096ca617889e45b5b8174c393",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "computedHash": "b10eab0a9684cd09cf34c31ef04a3bf530a5f4404422f9c520d42372d670c7fc",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github"
+    },
+    "geo-audit": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "0df405155ff43e0dd875b0b826c5ea518ee93cec0cf7868af7a2497df3be307e",
+      "skillPath": "skills/geo-audit/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "geo-compare": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "68bc385789437ce7497f1b59eca43fc2cf3c2e7e33af16cc202822531ea1a662",
+      "skillPath": "skills/geo-compare/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "geo-fix-content": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "0350caa5612a73a9d103d1b88c602bc230b025a0e0d750c13ff9bac3256f46a5",
+      "skillPath": "skills/geo-fix-content/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "geo-fix-llmstxt": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "ae6a41706a4a6f2b5c571ea38eb01dd3c25c0d63233bd056973325ecaad7c1c1",
+      "skillPath": "skills/geo-fix-llmstxt/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "geo-fix-schema": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "31d36da769d23f4134e28463a0010004254094b8ff0e4c03ff333cde518d563c",
+      "skillPath": "skills/geo-fix-schema/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "geo-monitor": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "7c5e996866cda8b9b92489a3db547933b9b0dde52b33837e201106b02657f43e",
+      "skillPath": "skills/geo-monitor/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    },
+    "marketing-skills": {
+      "commit": "c501e0b882fb493fe728e7054fd942bb025b0b09",
+      "computedHash": "7e6d8aecc5e87a079f8be19631675b759993d01ea0a2419d6dfd913195d3eb79",
+      "skillPath": ".agents/skills/marketing-skills/SKILL.md",
+      "source": "francevilla/skills",
+      "sourceType": "github"
+    },
+    "seo-analytics": {
+      "commit": "a564148cd569c49d7e7b3159d5f08b5defdc4a17",
+      "computedHash": "7948800daf85b128e0fa96ff1ab9072a91fedc09e32a11ef143d8486addd088e",
+      "skillPath": "skills/seo-analytics/SKILL.md",
+      "source": "Cognitic-Labs/geoskills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
