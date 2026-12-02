@@ -1,10 +1,15 @@
 # -*- coding: utf-8 -*-
 """Genera il PDF executive del report AF Energia dal sorgente Markdown."""
 import re
+import sys
 from fpdf import FPDF
 
-SRC = "reports/AF-Energia_Report_Digitale_CEO.md"
-OUT = "reports/AF-Energia_Report_Digitale_CEO.pdf"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "reports/AF-Energia_Report_Digitale_CEO.md"
+OUT = sys.argv[2] if len(sys.argv) > 2 else SRC.replace(".md", ".pdf")
+DOC_TITLE = sys.argv[3] if len(sys.argv) > 3 else "A.F. Energia — Report"
+DOC_HEADER = sys.argv[4] if len(sys.argv) > 4 else "A.F. ENERGIA S.R.L.  ·  IL CANALE DIGITALE COME LEVA COMMERCIALE"
+DOC_CLASS = sys.argv[5] if len(sys.argv) > 5 else "Riservato — uso interno"
+COVER_CONTEXT = sys.argv[6] if len(sys.argv) > 6 else "Assessment digitale — Dicembre 2026"
 
 FONT_DIR = "/usr/share/fonts/truetype/dejavu"
 NAVY = (20, 40, 70)
@@ -31,7 +36,7 @@ class Report(FPDF):
             return
         self.set_font("dv", "B", 7.5)
         self.set_text_color(*GRAY)
-        self.cell(0, 6, "A.F. ENERGIA S.R.L.  ·  IL CANALE DIGITALE COME LEVA COMMERCIALE", align="L")
+        self.cell(0, 6, DOC_HEADER, align="L")
         self.set_draw_color(*ACCENT)
         self.set_line_width(0.4)
         self.line(20, 15, 190, 15)
@@ -42,9 +47,9 @@ class Report(FPDF):
         self.set_font("dv", "", 7.5)
         self.set_text_color(*GRAY)
         if self.cover:
-            self.cell(0, 8, "RISERVATO — USO INTERNO", align="C")
+            self.cell(0, 8, DOC_CLASS.upper(), align="C")
         else:
-            self.cell(0, 8, f"Riservato — uso interno     ·     Dicembre 2026     ·     Pagina {self.page_no()}/{{nb}}", align="C")
+            self.cell(0, 8, f"{DOC_CLASS}     ·     Dicembre 2026     ·     Pagina {self.page_no()}/{{nb}}", align="C")
 
     # ---------- building blocks ----------
     def cover_page(self, title, subtitle, meta_lines):
@@ -60,17 +65,18 @@ class Report(FPDF):
         self.cell(0, 8, "A.F. ENERGIA S.R.L.", ln=1)
         self.set_font("dv", "", 9)
         self.set_text_color(190, 205, 220)
-        self.cell(0, 6, "Assessment digitale — Dicembre 2026", ln=1)
+        self.cell(0, 6, COVER_CONTEXT, ln=1)
 
         self.set_xy(20, 108)
         self.set_font("dvs", "B", 26)
         self.set_text_color(255, 255, 255)
-        self.multi_cell(170, 12, "Il canale digitale\ncome leva commerciale", align="L")
+        cover_title = subtitle if subtitle else "Report"
+        self.multi_cell(170, 12, cover_title, align="L")
 
         self.set_x(20)
         self.set_font("dv", "", 11)
         self.set_text_color(205, 218, 230)
-        self.multi_cell(165, 6.5, "Report di assessment UI/UX, esperienza cliente e tecnologia\ncon piano operativo a 90 giorni", align="L")
+        self.multi_cell(165, 6.5, "A.F. Energia S.r.l. — documento riservato", align="L")
 
         # bottom meta block
         self.set_xy(20, 236)
@@ -270,22 +276,27 @@ def main():
     blocks = parse_md(SRC)
     pdf = Report()
     pdf.alias_nb_pages()
-    pdf.set_title("A.F. Energia S.r.l. — Il canale digitale come leva commerciale")
-    pdf.set_author("Assessment digitale — Dicembre 2026")
-    pdf.set_subject("Report UI/UX, esperienza cliente e tecnologia con piano operativo a 90 giorni")
-    pdf.set_keywords("AF Energia, assessment digitale, CRO, attivazione online, piano 90 giorni")
+    pdf.set_title(DOC_TITLE)
+    pdf.set_author("Dicembre 2026")
+    pdf.set_subject(DOC_TITLE)
+    pdf.set_keywords("AF Energia, Deep CMS, migrazione, attivazione online, piano 90 giorni")
 
-    # Cover from the first 3 headings + meta
-    meta = [
-        "Destinatario: Amministratore Delegato / Direzione Generale",
-        "Perimetro: www.afenergia.it, portale clienti, journey di acquisizione e attivazione",
-        "Data: 2 dicembre 2026",
-    ]
-    pdf.cover_page(
-        "A.F. Energia S.r.l.",
-        "Il canale digitale come leva commerciale",
-        meta,
-    )
+    # Deriva sottotitolo e metadati dalle righe grezze (i metadati sono una riga per campo)
+    subtitle = ""
+    for kind, payload in blocks[:6]:
+        if kind == "h2":
+            subtitle = strip_md(payload)
+            break
+    meta = []
+    with open(SRC, encoding="utf-8") as f:
+        raw_lines = f.read().splitlines()
+    for line in raw_lines[:15]:
+        m = re.match(r"\*\*(Destinatario|Perimetro|Data|Redatto da):\*\*\s*(.*)", line)
+        if m:
+            meta.append(f"{m.group(1)}: {strip_md(m.group(2))}")
+    if not meta:
+        meta = ["Dicembre 2026"]
+    pdf.cover_page("A.F. Energia S.r.l.", subtitle, meta)
     # Chiudi la copertina (footer emesso con cover=True) e riparti dal contenuto
     pdf.cover = False
     pdf.add_page()
@@ -298,7 +309,7 @@ def main():
             if kind in ("h1", "h2", "h3", "hr"):
                 skip -= 1
                 continue
-        if kind == "p" and (payload.startswith("**Destinatario:**") or payload.startswith("**Perimetro:**") or payload.startswith("**Classificazione:**")):
+        if kind == "p" and re.match(r"\*\*(Destinatario|Perimetro|Classificazione|Redatto da|Data|Riferimenti):", payload):
             continue
         if kind == "hr":
             num_counter[0] = 0
@@ -331,7 +342,7 @@ def main():
             if ncol == 2:
                 widths = [52, 118]
             elif ncol == 3:
-                widths = [40, 52, 78]
+                widths = [58, 58, 54]
             elif ncol == 4:
                 widths = [45, 45, 45, 35]
             elif ncol == 5:
